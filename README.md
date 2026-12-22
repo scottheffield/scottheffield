@@ -17,7 +17,7 @@ I keep building so that what I tell clients comes from things I've tried myself.
 ## Currently
 
 - Based in Salt Lake City, Utah
-- Helping product and engineering teams turn AI speed into better shipped outcomes
+- Helping teams turn AI speed into better shipped outcomes
 - Open to advisory work with product and engineering teams
 
 ## Get in touch
