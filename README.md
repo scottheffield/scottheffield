@@ -1,6 +1,6 @@
 # Hi, I'm Scott
 
-I'm a hands-on AI advisor and founder of [Results Oriented](https://resultsoriented.net/). I work with software product and engineering leaders to improve how their teams build with AI, from idea to release.
+I'm a hands-on AI advisor and founder of [Results Oriented](https://resultsoriented.net/). I work with software product and engineering folks to improve how their teams build with AI, from idea to release.
 
 ## What I do
 
